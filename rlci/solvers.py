@@ -54,7 +54,7 @@ def RL(A, k, mode='rl', learning_rate=0.5, discount=0.99, max_episode=30,
         #idx = np.random.choice(range(NDIM),size=k,replace=False) 
 
         # state vector is 1 if "active" SD, 0 otherwise
-        state = np.zeros((NDIM), dtype=np.int)
+        state = np.zeros((NDIM), dtype=int)
         state[idx] = 1  # set topk rows from initialization to "active"
 
         # initial guess; note argwhere returns a 1D array, but we want 0D
